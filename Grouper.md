@@ -36,11 +36,15 @@ Shared inboxes should be advertised on the website and in all Instagram bios. Wh
 | TCUTreasury@tufts.edu            | N/A                               | https://outlook.office.com/mail/TCUTreasury@tufts.edu/            | TCUTREASURY_Permissions  | Treasurers                   |
 | TCUWebmaster@tufts.edu           | N/A                               | https://outlook.office.com/mail/TCUWebmaster@tufts.edu/           | TCUWEBMASTER_Permissions | Webmaster + OCL + Chair CSL  |
 
+### Out of Office Messages
+
+Setting up out of office (OOO) auto-reply messages are pretty intuitive and there are a number of guides online. The TCU Government should set up OOO on any inbox they are not actively checking, notably during breaks. This is essential for ensuring the student body has trust that when contacting the government, someone is actively checking the inbox unless they are notified otherwise.
+
 ### Instructions for Accessing Inboxes
 
 Inboxes can be accessed by the following:
 
-##### Website:
+**Website**
 
 1. Log in to your normal Tufts [Outlook](https://outlook.office.com/mail/)
 
@@ -54,13 +58,13 @@ Inboxes can be accessed by the following:
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/5qmfik7nz1xmtbb3atwytvelxk8v4ahp "https://tufts.box.com/s/5qmfik7nz1xmtbb3atwytvelxk8v4ahp")
 
-##### MacOS:
+**MacOS**
 
 1. Press "File" > "Open" > Shared Mailbox
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/t826rdimdpf6yhh8yaxosqn5msciz6kx "https://tufts.box.com/s/t826rdimdpf6yhh8yaxosqn5msciz6kx")
 
-##### iOS:
+**iOS**
 
 1. Press your icon in the top left
 
@@ -69,10 +73,6 @@ Inboxes can be accessed by the following:
 3. Press "Add Shared Mailbox"
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/dzwgkzio9xi2ejhmlutm52iec7auyy77 "https://tufts.box.com/s/dzwgkzio9xi2ejhmlutm52iec7auyy77")
-
-### Out of Office Messages
-
-Setting up out of office (OOO) auto-reply messages are pretty intuitive and there are a number of guides online. The TCU Government should set up OOO on any inbox they are not actively checking, notably during breaks. This is essential for ensuring the student body has trust that when contacting the government, someone is actively checking the inbox unless they are notified otherwise.
 
 ## Distribution Lists
 
@@ -133,7 +133,7 @@ You should now see the groups:
 > [!WARNING]
 > It is absolutely critical that ECOM emails OCL every time there is any change in membership in the TCU Government. Similarly, the Senate must email OCL every time a change happens within the Senate like a resignation or Trustee Rep appointment. This is the only way the TCU Directory can remain up-to-date.
 
-##### Instructions for adding members:
+##### Adding members
 
 1. Ensure the TCU Directory is up-to-date
 
@@ -171,9 +171,7 @@ You should now see the groups:
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc "https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc")
 
-##### Instructions for removing members:
-
-If you need to remove an individual member (possibly due to a resignation):
+##### Removing members
 
 1. Navigate to the correct Grouper group
 
