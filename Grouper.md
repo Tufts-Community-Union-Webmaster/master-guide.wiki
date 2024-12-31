@@ -74,13 +74,13 @@ Inboxes can be accessed by the following:
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/dzwgkzio9xi2ejhmlutm52iec7auyy77 "https://tufts.box.com/s/dzwgkzio9xi2ejhmlutm52iec7auyy77")
 
-## Distribution Lists
+# Distribution Lists
 
-### Introduction to Distribution Lists
+## Introduction to Distribution Lists
 
 Distribution Lists (DLs) are lists internal to the TCU Government that allow for government-wide or branch-wide communication. The membership for DLs are defined by Grouper, the same way access is defined for shared inboxes. DLs are different from e-lists. E-lists are used for external communication to large groups of the student body.
 
-### List Settings
+## List Settings
 
 - Lists are automatically hidden from the Outlook directory, because we do not want to confuse a student searching for a TCU email in the directory.
 
@@ -88,7 +88,7 @@ Distribution Lists (DLs) are lists internal to the TCU Government that allow for
 
 - For OCL/other administrators who may need to contact these lists, they should be added to members of the `TCUWEBMASTER_Permissions` grouper group.
 
-### List of Distribution Lists
+## List of Distribution Lists
 
 | Email Address                   | Membership                | Grouper Group                                        |
 | ------------------------------- | ------------------------- | ---------------------------------------------------- |
@@ -97,11 +97,11 @@ Distribution Lists (DLs) are lists internal to the TCU Government that allow for
 | TCUJOfficers@tufts.edu          | All of J                  | TCUJUDICIARY_Permissions                             |
 | TCUECOMOfficers@tufts.edu       | All of ECOM               | TCUECOM_Permissions                                  |
 
-## Controlling Access with Grouper
+# Controlling Access with Grouper
 
 Grouper is a tool used to control access to membership across different systems at Tufts. Grouper membership utilizes UTLNs. Grouper lists sync with the active directory approximately 30 minutes after changes are made.
 
-### Instructions for Accessing Grouper
+## Instructions for Accessing Grouper
 
 1. Go to https://grouper.it.tufts.edu
 
@@ -117,7 +117,7 @@ You should now see the groups:
 
 <img title="" src="assets/grouper/4.png" alt="" width="518">
 
-### List of Grouper Groups
+## List of Grouper Groups
 
 | Grouper Name             | Purpose                                                                                | Membership                   |
 | ------------------------ | -------------------------------------------------------------------------------------- | ---------------------------- |
@@ -128,12 +128,12 @@ You should now see the groups:
 | TCUTREASURY_Permissions  | Control access to Treasury's shared inbox                                              | Treasurers                   |
 | TCUWEBMASTER_Permissions | Control access to Webmaster's shared inbox & designate ownership of all Grouper groups | Webmaster + OCL + Chair CSL  |
 
-### Managing Grouper Membership
+## Managing Grouper Membership
 
 > [!WARNING]
 > It is absolutely critical that ECOM emails OCL every time there is any change in membership in the TCU Government. Similarly, the Senate must email OCL every time a change happens within the Senate like a resignation or Trustee Rep appointment. This is the only way the TCU Directory can remain up-to-date.
 
-##### Adding members
+### Adding members
 
 1. Ensure the TCU Directory is up-to-date
 
@@ -171,7 +171,7 @@ You should now see the groups:
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc "https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc")
 
-##### Removing members
+### Removing members
 
 1. Navigate to the correct Grouper group
 
