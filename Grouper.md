@@ -26,8 +26,6 @@ Shared inboxes should be advertised on the website and in all Instagram bios. Wh
 
 ## List of Inboxes
 
-*not case sensitive*
-
 | Inbox Name                       | Alias                             | Access Link                                                       | Grouper Group            | Membership                   |
 | -------------------------------- | --------------------------------- | ----------------------------------------------------------------- | ------------------------ | ---------------------------- |
 | TCUElectionsCommission@tufts.edu | TCUECOM@tufts.edu, ecom@tufts.edu | https://outlook.office.com/mail/TCUElectionsCommission@tufts.edu/ | TCUECOM_Permissions      | All of ECOM                  |
@@ -35,6 +33,8 @@ Shared inboxes should be advertised on the website and in all Instagram bios. Wh
 | TCUSenate@tufts.edu              | N/A                               | https://outlook.office.com/mail/TCUSenate@tufts.edu/              | TCUSENATE_Permissions    | Senate Exec + Chair Outreach |
 | TCUTreasury@tufts.edu            | N/A                               | https://outlook.office.com/mail/TCUTreasury@tufts.edu/            | TCUTREASURY_Permissions  | Treasurers                   |
 | TCUWebmaster@tufts.edu           | N/A                               | https://outlook.office.com/mail/TCUWebmaster@tufts.edu/           | TCUWEBMASTER_Permissions | Webmaster + OCL + Chair CSL  |
+
+*not case sensitive*
 
 ## Out of Office Messages
 
