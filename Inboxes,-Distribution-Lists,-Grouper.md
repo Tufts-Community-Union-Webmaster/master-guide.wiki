@@ -170,8 +170,9 @@ You should now see the groups:
 <img title="" src="assets/grouper/G7.png" alt="" width="470">
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc "https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc")
+
 > [!NOTE]
-> Follow the email template in [Templates](#Email-Templates#notifying-access-to--instructions-for-using-shared-inboxes)
+> Follow the email template...
 
 ### Removing members
 
