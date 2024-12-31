@@ -2,9 +2,9 @@
 
 The Tufts Community Union government utilizes multiple internal distribution lists and shared inboxes.
 
-## Shared Inboxes
+# Shared Inboxes
 
-### Introduction to Shared Inboxes
+## Introduction to Shared Inboxes
 
 In order to maximize the transparency and accessibility for the student body as well as ease-of-use for the TCU Government:
 
@@ -16,15 +16,15 @@ In order to maximize the transparency and accessibility for the student body as 
 
 - Whenever not being checked, shared inboxes should have out of office notifications.
 
-#### Importance of Using Shared Inboxes
+### Importance of Using Shared Inboxes
 
 Shared inboxes are a key tool for the TCU for everyday tasks. They help students communicate with their elected representatives using Tufts-owned & Tufts-managed platforms; having Tufts-integrated points of communication are especially important for transparency and accessibility purposes. For example, students may not have instagram nor trust emailing a random gmail account. For these reasons, communication with the student body should mainly take place on these shared inbox accounts (supplemented by checking Instagram DMs and other applicable areas). No email platform (like Gmail) should ever be used for email communication. Gmail also uses passwords instead of Tufts account integrated access; historically, they have been hard to transition properly across terms and often get lost and unused.
 
-#### Successfully Using Shared Inboxes
+### Successfully Using Shared Inboxes
 
 Shared inboxes should be advertised on the website and in all Instagram bios. Whenever students need to contact the TCU with information, the designated shared inbox should always be used. For example, ECOM should always use their inbox to answer students' questions regarding elections and communicate with candidates using these inboxes. Additionally, these inboxes must be checked frequently by multiple individuals. Replies should originate from the shared inbox, except in special circumstances. Out of office replies should always be enabled when inboxes are not being checked.
 
-### List of Inboxes
+## List of Inboxes
 
 *not case sensitive*
 
@@ -36,11 +36,11 @@ Shared inboxes should be advertised on the website and in all Instagram bios. Wh
 | TCUTreasury@tufts.edu            | N/A                               | https://outlook.office.com/mail/TCUTreasury@tufts.edu/            | TCUTREASURY_Permissions  | Treasurers                   |
 | TCUWebmaster@tufts.edu           | N/A                               | https://outlook.office.com/mail/TCUWebmaster@tufts.edu/           | TCUWEBMASTER_Permissions | Webmaster + OCL + Chair CSL  |
 
-### Out of Office Messages
+## Out of Office Messages
 
 Setting up out of office (OOO) auto-reply messages are pretty intuitive and there are a number of guides online. The TCU Government should set up OOO on any inbox they are not actively checking, notably during breaks. This is essential for ensuring the student body has trust that when contacting the government, someone is actively checking the inbox unless they are notified otherwise.
 
-### Instructions for Accessing Inboxes
+## Instructions for Accessing Inboxes
 
 Inboxes can be accessed by the following:
 
