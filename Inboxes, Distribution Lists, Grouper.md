@@ -107,15 +107,15 @@ Grouper is a tool used to control access to membership across different systems 
 
 2. Sign in
 
-<img title="" src="assets/grouper/2.png" alt="" width="522">
+<img title="" src="assets/grouper/2.png" alt="" width="520">
 
 3. Press `My groups` 
 
-<img title="" src="assets/grouper/3.png" alt="" width="244">
+<img title="" src="assets/grouper/3.png" alt="" width="245">
 
 You should now see the groups:
 
-<img title="" src="assets/grouper/4.png" alt="" width="518">
+<img title="" src="assets/grouper/4.png" alt="" width="520">
 
 ## List of Grouper Groups
 
@@ -139,35 +139,35 @@ You should now see the groups:
 
 2. Copy the respective UTLNs; *Separate columns are available to the right of the Senate tab for TCUSENATE_Permissions and TCUTreasury_Permissions*
 
-<img title="" src="assets/grouper/G1.png" alt="" width="466">
+<img title="" src="assets/grouper/G1.png" alt="" width="470">
 
 3. Navigate to the correct Grouper group
 
-<img title="" src="assets/grouper/4.png" alt="" width="469">
+<img title="" src="assets/grouper/4.png" alt="" width="470">
 
 4. Press `Add members`
 
-<img title="" src="assets/grouper/G3.png" alt="" width="473">
+<img title="" src="assets/grouper/G3.png" alt="" width="470">
 
 5. Press `Import a list of members`
 
-<img title="" src="assets/grouper/G4.png" alt="" width="473">
+<img title="" src="assets/grouper/G4.png" alt="" width="470">
 
 6. Press `Copy/paste a list of member IDs`
 
-<img title="" src="assets/grouper/G5.png" alt="" width="477">
+<img title="" src="assets/grouper/G5.png" alt="" width="470">
 
 7. Paste the copied UTLNs into the box
 
 8. Press `Validate entries`
 
-<img title="" src="assets/grouper/G6.png" alt="" width="476">
+<img title="" src="assets/grouper/G6.png" alt="" width="470">
 
 9. Check `Replace existing members`. This option will completely clear the list before adding the list you have inputted into the text box. Keep this checked unless you are making a small adjustment like adding 1 member.
 
 10. Press `Add members`
 
-<img title="" src="assets/grouper/G7.png" alt="" width="480">
+<img title="" src="assets/grouper/G7.png" alt="" width="470">
 
 [VIDEO TUTORIAL](https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc "https://tufts.box.com/s/galy65ytjtf0hn5sc5g1wd1nlkw5jzlc")
 
