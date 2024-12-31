@@ -1,1 +1,1 @@
-[Webmaster](assets/webmaster.png)
+![webmaster logo](assets/webmaster.png)
