@@ -2,9 +2,11 @@
 
 # Introduction
 
-## Importance of Maintaining Website
+## Maintaining Website
 
-## Importance of Maintaining Links Section
+## Maintaining Links Section
+
+## Displaying Bylaws & Contacts
 
 # Access
 
