@@ -61,11 +61,31 @@ The website should be regularly maintained by the Historian/Technician for each 
 
 ## Linked Sections
 
-insert table of sections
+Linked sections are those that appear in the navigation bar at the top of the menu. Linked sections are generally reserved for the branches of the Government.
+
+Here is how linked sections look on the website:
+
+![](assets/website/linked.png)
+
+Here is how linked sections look on the admin panel:
+
+<img src="assets/website/linkedAdmin.png" title="" alt="" width="207">
 
 ## Non-Linked Sections
 
-insert table of non-linked
+Non-linked sections still pages of content on the website; however, they can only be accessed by knowing their hyperlinks, and are not automatically displayed on the navigation bar at the top of the website. Non-linked pages should be used when creating a supplemental or less important webpage.
+
+Here is how non-linked sections look in the admin panel:
+
+<img title="" src="assets/website/nonlinked.png" alt="" width="229">
+
+Here is a list of current non-linked pages
+
+| Name                               | Link                 | Purpose                                                                                                                  |
+| ---------------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| ECOM Results Archive               | ecom/results-archive | An archive of past election results, maintained by ECOM                                                                  |
+| ECOM Voter Guide                   | ecom/voter-guide     | The voter guide that is published during voting season and contains information about each candidate, maintained by ECOM |
+| Webmaster Shared Calendar Tutorial | webmaster/calendar   | The Webmaster's guide for adding the official TCU calendars to a calendar manager                                        |
 
 # Management
 
