@@ -69,7 +69,7 @@ Here is how linked sections look on the website:
 
 Here is how linked sections look on the admin panel:
 
-<img src="assets/website/linkedAdmin.png" title="" alt="" width="207">
+<img src="assets/website/linkedAdmin.png" title="" alt="" width="230">
 
 ## Non-Linked Sections
 
@@ -77,7 +77,7 @@ Non-linked sections are still pages of content on the website; however, they can
 
 Here are how non-linked sections look in the admin panel:
 
-<img title="" src="assets/website/nonlinked.png" alt="" width="229">
+<img title="" src="assets/website/nonlinked.png" alt="" width="230">
 
 Here is a list of current non-linked pages:
 
@@ -97,7 +97,7 @@ Here is a list of current non-linked pages:
 
 2. Press the Settings button.
 
-<img src="assets/website/A0.png" title="" alt="" width="306">
+<img src="assets/website/A0.png" title="" alt="" width="300">
 
 3. Choose a URL for the webpage. The URL should always include the section's url and then a simple and short link. For example, a page about resolutions hosted within the Senate's section should be (`senate/resolution`). Enter that into `URL Slug`. **Uncheck `Enable Page` if you are not ready to publish the page.**
 
@@ -118,25 +118,25 @@ As seen here, when `Section Test` (https://tcu.tufts.edu/section-test/) is press
 
 To fix this:
 
-1.  Go to the Admin Panel > Press the Settings button for the Section
+1. Go to the Admin Panel > Press the Settings button for the Section
 
-<img src="assets/website/B3.png" title="" alt="" width="390">
+<img src="assets/website/B3.png" title="" alt="" width="375">
 
 2. **Copy** the URL slug
 
-<img src="assets/website/B4.png" title="" alt="" width="286">
+<img src="assets/website/B4.png" title="" alt="" width="375">
 
 3. Go to the Settings button for the Main Page
 
-<img src="assets/website/B5.png" title="" alt="" width="315">
+<img src="assets/website/B5.png" title="" alt="" width="375">
 
 4. **Select** the entire URL slug
 
-<img title="" src="assets/website/B6.png" alt="" width="360">
+<img title="" src="assets/website/B6.png" alt="" width="375">
 
 5. **Paste** the Section's URL to the box
 
-<img src="assets/website/B7.png" title="" alt="" width="361">
+<img src="assets/website/B7.png" title="" alt="" width="375">
 
 6. Add a slash ("/") at the end of the URL
 
