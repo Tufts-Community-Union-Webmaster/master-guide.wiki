@@ -63,11 +63,11 @@ The website should be regularly maintained by the Historian/Technician for each 
 
 Linked sections are those that appear in the navigation bar at the top of the menu. Linked sections are generally reserved for the branches of the Government.
 
-Here is how linked sections look on the website:
+Here are how linked sections look on the website:
 
 ![](assets/website/linked.png)
 
-Here is how linked sections look on the admin panel:
+Here are how linked sections look on the admin panel:
 
 <img src="assets/website/linkedAdmin.png" title="" alt="" width="230">
 
