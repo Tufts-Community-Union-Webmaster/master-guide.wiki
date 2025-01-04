@@ -73,13 +73,13 @@ Here is how linked sections look on the admin panel:
 
 ## Non-Linked Sections
 
-Non-linked sections still pages of content on the website; however, they can only be accessed by knowing their hyperlinks, and are not automatically displayed on the navigation bar at the top of the website. Non-linked pages should be used when creating a supplemental or less important webpage.
+Non-linked sections are still pages of content on the website; however, they can only be accessed by knowing their hyperlinks, and are not displayed on the navigation bar at the top of the website. Non-linked pages should be used when creating a supplemental or less important webpage.
 
-Here is how non-linked sections look in the admin panel:
+Here are how non-linked sections look in the admin panel:
 
 <img title="" src="assets/website/nonlinked.png" alt="" width="229">
 
-Here is a list of current non-linked pages
+Here is a list of current non-linked pages:
 
 | Name                               | Link                 | Purpose                                                                                                                  |
 | ---------------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------ |
@@ -89,16 +89,58 @@ Here is a list of current non-linked pages
 
 # Management
 
-## Setting up New Page
+## Creating a New Page
 
-### Choosing URL
+1. Choose a section for the page. Most often, this will be the section that corresponds to the branch of the Government. Press `Add Page`. Name the page.
 
-### Adding to a Section
+<img src="assets/website/A00.png" title="" alt="" width="300">
+
+2. Press the Settings button.
+
+<img src="assets/website/A0.png" title="" alt="" width="306">
+
+3. Choose a URL for the webpage. The URL should always include the section's url and then a simple and short link. For example, a page about resolutions hosted within the Senate's section should be (`senate/resolution`). Enter that into `URL Slug`. **Uncheck `Enable Page` if you are not ready to publish the page.**
+
+<img src="assets/website/A1.png" title="" alt="" width="509">
 
 > [!CAUTION]
 > If setting up the main page of a section (e.g. the About Senate bar for Senate), then refer to the next section.
 
-## Setting up URL for Main Page of Section
+### Creating a Section's Main Page
+
+A section's main page refers to the page is the first page that someone should enter when typing in the URL of a section. For example, the `About Senate` page is the first page that a user should enter when they type `tcu.tufts.edu/senate` (or if they click the `Senate` on the navigation bar). The main page and section need to **share the same URL**.
+
+As seen here, when `Section Test` (https://tcu.tufts.edu/section-test/) is pressed, the home page of `Section Test` has a different URL (https://tcu.tufts.edu/section-test/main-page-of-section) then the URL of `Section Test`.
+
+<img src="assets/website/B1.png" title="" alt="" width="482">
+
+<img src="assets/website/B2.png" title="" alt="" width="490"> 
+
+To fix this:
+
+1.  Go to the Admin Panel > Press the Settings button for the Section
+
+<img src="assets/website/B3.png" title="" alt="" width="390">
+
+2. **Copy** the URL slug
+
+<img src="assets/website/B4.png" title="" alt="" width="286">
+
+3. Go to the Settings button for the Main Page
+
+<img src="assets/website/B5.png" title="" alt="" width="315">
+
+4. **Select** the entire URL slug
+
+<img title="" src="assets/website/B6.png" alt="" width="360">
+
+5. **Paste** the Section's URL to the box
+
+<img src="assets/website/B7.png" title="" alt="" width="361">
+
+6. Add a slash ("/") at the end of the URL
+
+<img src="assets/website/B8.png" title="" alt="" width="375">
 
 ## Redirects
 
