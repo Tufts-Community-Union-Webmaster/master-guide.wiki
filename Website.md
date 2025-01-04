@@ -103,6 +103,8 @@ Here is a list of current non-linked pages:
 
 <img src="assets/website/A1.png" title="" alt="" width="509">
 
+[VIDEO TUTORIAL](https://tufts.box.com/s/h0urdedvqcolf5b2drwdktlsydwr05lg)
+
 > [!CAUTION]
 > If setting up the main page of a section (e.g. the About Senate bar for Senate), then refer to the next section.
 
@@ -142,15 +144,71 @@ To fix this:
 
 <img src="assets/website/B8.png" title="" alt="" width="375">
 
+[VIDEO TUTORIAL](https://tufts.box.com/s/63ipxveb20pgs0362fwpsmqyk2mi39nb)
+
 ## Redirects
 
 ### Navigating to Link Redirect Center
 
+1. Press the Settings button in the bottom left corner
+
+<img src="assets/website/C1.png" title="" alt="" width="140">
+
+2. Press `Developer Tools`
+
+<img title="" src="assets/website/C2.png" alt="" width="450">
+
+3. Press `URL Mappings`
+
+<img src="assets/website/C3.png" title="" alt="" width="450">
+
+4. You will now see the URL mapping screen
+
+<img title="" src="assets/website/C4.png" alt="" width="450">
+
 ### Setting up Redirects
+
+[Please refer to this article for a comprehensive guide](https://tuftscommunityunion.squarespace.com/api/auth/sso/help?path=/hc/articles/205815308)
+
+1. Go to a new line
+
+2. Use the format `<original url> -> <new url> 301`
+
+3. Make sure each redirect has its own line
+
+Use the examples already made. For example, if you want `tcu.tufts.edu/hello` to forward to `https://www.example.com`, you would type in `/hello -> https://www.example.com 301`. 
 
 ## Recommended Setup for Voting Season
 
+*coming soon*
+
 ## Announcement Bar
+
+The announcement bar is red display bar that appears at the top of the entire TCU website. This bar can be used to temporarily display important information. The announcement bar has been used in the past to communicate suspended operations due to a snow emergency, the SJP/CPLT resolution special procedures/results, and voting information/results.
+
+Here is an example of the announcement bar in action:
+
+![](assets/website/D5.png)
+
+Steps to enable the bar:
+
+1. Scroll down to `Utilities`. Press `Website Tools`
+
+<img title="" src="assets/website/D1.png" alt="" width="350">
+
+2. Press `Announcement Bar`
+
+<img src="assets/website/D2.png" title="" alt="" width="350">
+
+3. Press `Enable Announcement Bar`
+
+<img src="assets/website/D3.png" title="" alt="" width="350">
+
+4. Modify the message and optionally add a link
+
+<img src="assets/website/D4.png" title="" alt="" width="350">
+
+5. To disable the announcement bar, select `Enable Announcement Bar` and then press `Disable Announcement Bar`
 
 # Billing
 
