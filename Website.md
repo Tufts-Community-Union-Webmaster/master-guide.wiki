@@ -212,7 +212,7 @@ Steps to enable the bar:
 
 # Billing
 
-The billing portal is found [here](https://tuftscommunityunion.squarespace.com/config/settings/billing). Make sure you communicate with CLFO well in advance of the pending bill. Make sure they have the log-in credentials. The money for the website comes out of the TCU Senate's budget `A901910`.
+The billing portal is found [here](https://tuftscommunityunion.squarespace.com/config/settings/billing). Make sure someone communicates with CLFO well in advance of the pending bill. Make sure CLFO has the log-in credentials. The money for the website comes out of the TCU Senate's budget `A901910`.
 
 > [!WARNING]
 > Make sure someone is the designated point of contact to manage the billing, and make sure this person **proactively** plans to work with CLFO well in advance. Historically, the website always expires and stops working because no one takes responsibility and allows the subscription to lapse.
