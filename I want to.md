@@ -48,6 +48,13 @@ Remember to send emails when a user is added to:
 
 When naming the file, the recommended naming convention is `<verb> <short description>`. Example: `Establish a SWANA Center`.
 
+# Minutes Process
 
+1. Publish the minutes on box
+- Ensure minutes are named consistently
+
+- Ensure minutes comprehensively document internal elections and bylaw/resolution passage & vote-counts
+
+- Always note when the TPM is passed at the beginning of the year
 
 
