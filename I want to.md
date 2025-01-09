@@ -22,7 +22,7 @@ Remember to send emails when a user is added to:
 
 - Box access
 
-- Website access
+- Website access (link to the Website guide)
 
 - E-list access
 
@@ -56,5 +56,3 @@ When naming the file, the recommended naming convention is `<verb> <short descri
 - Ensure minutes comprehensively document internal elections and bylaw/resolution passage & vote-counts
 
 - Always note when the TPM is passed at the beginning of the year
-
-

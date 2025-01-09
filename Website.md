@@ -184,7 +184,7 @@ Use the examples already made. For example, if you want `tcu.tufts.edu/hello` to
 
 ## Announcement Bar
 
-The announcement bar is red display bar that appears at the top of the entire TCU website. This bar can be used to temporarily display important information. The announcement bar has been used in the past to communicate suspended operations due to a snow emergency, the SJP/CPLT resolution special procedures/results, and voting information/results.
+The announcement bar is a red display bar that appears at the top of the entire TCU website. This bar can be used to temporarily display important information. The announcement bar has been used in the past to communicate suspended operations due to a snow emergency, the SJP/CPLT resolution special procedures/results, and voting information/results.
 
 Here is an example of the announcement bar in action:
 
@@ -211,6 +211,11 @@ Steps to enable the bar:
 5. To disable the announcement bar, select `Enable Announcement Bar` and then press `Disable Announcement Bar`
 
 # Billing
+
+The billing portal is found [here](https://tuftscommunityunion.squarespace.com/config/settings/billing). Make sure you communicate with CLFO well in advance of the pending bill. Make sure they have the log-in credentials. The money for the website comes out of the TCU Senate's budget `A901910`.
+
+> [!CRITICAL]
+> Make sure someone is the designated point of contact to manage the billing, and make sure this person **proactively** plans to work with CLFO well in advance. Historically, the website always expires and stops working because no one takes responsibility and allows the subscription to lapse.
 
 # Considerations
 
