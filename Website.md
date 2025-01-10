@@ -178,6 +178,8 @@ To fix this:
 
 Use the examples already made. For example, if you want `tcu.tufts.edu/hello` to forward to `https://www.example.com`, you would type in `/hello -> https://www.example.com 301`. 
 
+### List of Redirects
+
 ## Recommended Setup for Voting Season
 
 *coming soon*
