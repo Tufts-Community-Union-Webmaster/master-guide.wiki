@@ -46,7 +46,7 @@ Remember to send emails when a user is added to:
    
    * The date of the vote
 
-When naming the file, the recommended naming convention is `<verb> <short description>`. Example: `Establish a SWANA Center`.
+When naming the file, the recommended naming convention is `S.<year>-<#> <verb> <short description>`. Example: `S.24-1 Establish a SWANA Center`.
 
 # Minutes Process
 
