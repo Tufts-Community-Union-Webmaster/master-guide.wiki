@@ -59,7 +59,7 @@ to box and all references should point towards the official box site and files. 
 
 3. Press "Link Settings", and ensure the settings look just like this:
 
-![](/Users/anand/Documents/GitHub/TCUWebmasterGuide/assets/2025-01-09-19-34-10-image.png)
+![](assets/cb/T3.png)
 
 ### TCU Website Shortcut Broken
 
