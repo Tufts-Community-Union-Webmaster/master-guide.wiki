@@ -24,7 +24,7 @@ to box and all references should point towards the official box site and files. 
 
 ![](assets/cb/1.png)
 
-3. Sign the PDF document. Refer to Document Signing section.
+3. Sign the PDF document. Refer to [Document Signing](Document-Signing) section.
 
 4. Navigate to the existing folder on the file sync (Tufts Community Union -> Constitution & Bylaws) and note down the exact way the file is named (before the .pdf).
 
@@ -75,4 +75,38 @@ Signing a document serves as an official digital signature placed on any PDF fil
 
 There is one official certificate for the Tufts Community Union, and it should always stay just that. Multiple certificates defeat the purpose in the first place. The certificate is found in the Office of the Webmaster folder as a ".p12" file. This is then paired with a password which allows someone to assign the certificate to a file. This process is done using Adobe Acrobat.
 
+1. Download the TCU Certificate file from Box
 
+<img src="assets/cb/A1.png" title="" alt="" width="430">
+
+2. Go to Adobe Acrobat and search `Certificates` in the top right search bar.
+
+<img src="assets/cb/A2.png" title="" alt="" width="430">
+
+3. Press `Certify (Invisible signature)`
+
+<img src="assets/cb/A3.png" title="" alt="" width="430">
+
+4. **STEPS 3-6 FIRST TIME ONLY:** Press `Configure new Digital ID``
+
+<img src="assets/cb/A4.png" title="" alt="" width="430">
+
+5. Press `Use a Digital ID from a file`
+
+<img title="" src="assets/cb/A5.png" alt="" width="430">
+
+6. Navigate to the `.p12` file in your downloads select it and press `Open`
+
+<img src="assets/cb/A6.png" title="" alt="" width="430">
+
+7. It should now appear in your certificate bar; select it
+
+<img title="" src="assets/cb/A7.png" alt="" width="430">
+
+8. Select `No changes allowed` and paste in the password for the certificate (found in email or Box)
+
+<img src="assets/cb/A8.png" title="" alt="" width="430">
+
+9. Press `Sign`. Make sure you put the signed file in a folder called "Signed" so you do not overwrite the unsigned file. Keep the unsigned file in a separate folder so you are able to modify it and re-sign it in case you messed something up.
+
+<img src="assets/cb/A8.png" title="" alt="" width="430">
