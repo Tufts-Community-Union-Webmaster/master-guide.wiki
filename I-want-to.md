@@ -12,7 +12,7 @@
 
 6. If ECOM Chair or Technician, check with susan.remondi@tufts.edu that ECOM Qualtrics folder permissions are properly set
 
-7. If on the approved list for the Website password, distribute password
+7. If on the approved list for the Website password, [distribute password](Website#transitioning-password-each-year)
    
    * Reset password entirely if start of new semester
 
