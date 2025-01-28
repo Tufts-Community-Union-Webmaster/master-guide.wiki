@@ -2,7 +2,7 @@
 
 1. Ensure directory is properly updated
 
-2. Update the Grouper lists accordingly
+2. [Update the Grouper lists accordingly](Inboxes,-Distribution-Lists,-Grouper#controlling-access-with-grouper)
 
 3. Check the e-list permissions matrix and update the e-list permissions accordingly
 
