@@ -28,8 +28,6 @@ Remember to send emails when a user is added to:
 
 - E-list access
 
-
-
 **NOT COMPLETE**
 
 |                                  | President       | Treasurer       | Parliamentarian | Historian       | Outreach Chair        | Associate Treasurer | All Senate Executive Board | All Treasury            | All Senate    | J Chair         | J Historian     | All J                    | ECOM Chair      | ECOM Technician | All ECOM            |

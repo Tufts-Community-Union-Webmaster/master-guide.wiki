@@ -26,13 +26,13 @@ Shared inboxes should be advertised on the website and in all Instagram bios. Wh
 
 ## List of Inboxes
 
-| Inbox Name                       | Alias                             | Access Link                                                       | Grouper Group            | Membership                   |
-| -------------------------------- | --------------------------------- | ----------------------------------------------------------------- | ------------------------ | ---------------------------- |
-| TCUElectionsCommission@tufts.edu | TCUECOM@tufts.edu, ecom@tufts.edu | https://outlook.office.com/mail/TCUElectionsCommission@tufts.edu/ | TCUECOM_Permissions      | All of ECOM                  |
-| TCUJudiciary@tufts.edu           | TCUJ@tufts.edu                    | https://outlook.office.com/mail/TCUJudiciary@tufts.edu/           | TCUJUDICIARY_Permissions | All of Judiciary             |
-| TCUSenate@tufts.edu              | N/A                               | https://outlook.office.com/mail/TCUSenate@tufts.edu/              | TCUSENATE_Permissions    | Senate Exec + Chair Outreach |
-| TCUTreasury@tufts.edu            | N/A                               | https://outlook.office.com/mail/TCUTreasury@tufts.edu/            | TCUTREASURY_Permissions  | Treasurers                   |
-| TCUWebmaster@tufts.edu           | N/A                               | https://outlook.office.com/mail/TCUWebmaster@tufts.edu/           | TCUWEBMASTER_Permissions | Webmaster + OCL + Chair CSL  |
+| Inbox Name                       | Alias                             | Access Link                                                       | Grouper Group              | Membership                   |
+| -------------------------------- | --------------------------------- | ----------------------------------------------------------------- | -------------------------- | ---------------------------- |
+| TCUElectionsCommission@tufts.edu | TCUECOM@tufts.edu, ecom@tufts.edu | https://outlook.office.com/mail/TCUElectionsCommission@tufts.edu/ | TCUElectionsCommission_REF | All of ECOM                  |
+| TCUJudiciary@tufts.edu           | TCUJ@tufts.edu                    | https://outlook.office.com/mail/TCUJudiciary@tufts.edu/           | TCUJudiciary_REF           | All of Judiciary             |
+| TCUSenate@tufts.edu              | N/A                               | https://outlook.office.com/mail/TCUSenate@tufts.edu/              | TCUSenate_Ref              | Senate Exec + Chair Outreach |
+| TCUTreasury@tufts.edu            | N/A                               | https://outlook.office.com/mail/TCUTreasury@tufts.edu/            | TCUTreasury_REF            | Treasurers                   |
+| TCUWebmaster@tufts.edu           | N/A                               | https://outlook.office.com/mail/TCUWebmaster@tufts.edu/           | TCUWebmaster_REF           | Webmaster + OCL + Chair CSL  |
 
 *not case sensitive*
 
@@ -86,16 +86,16 @@ Distribution Lists (DLs) are lists internal to the TCU Government that allow for
 
 - All members of the TCU Government can email any of the distribution lists. However, the general student body cannot email these. They are meant for internal use only.
 
-- For OCL/other administrators who may need to contact these lists, they should be added to members of the `TCUWEBMASTER_Permissions` grouper group.
+- For OCL/other administrators who may need to contact these lists, they should be added to members of the `TCUWebmaster_REF` grouper group.
 
 ## List of Distribution Lists
 
-| Email Address                   | Membership                | Grouper Group                                        |
-| ------------------------------- | ------------------------- | ---------------------------------------------------- |
-| TCUGovernmentOfficers@tufts.edu | All of the TCU Government | All of the below combined + TCUWEBMASTER_Permissions |
-| TCUSenateOfficers@tufts.edu     | All of Senate             | TCUSENATE_ALL                                        |
-| TCUJOfficers@tufts.edu          | All of J                  | TCUJUDICIARY_Permissions                             |
-| TCUECOMOfficers@tufts.edu       | All of ECOM               | TCUECOM_Permissions                                  |
+| Email Address                   | Membership                | Grouper Group                                |
+| ------------------------------- | ------------------------- | -------------------------------------------- |
+| TCUGovernmentOfficers@tufts.edu | All of the TCU Government | All of the below combined + TCUWebmaster_REF |
+| TCUSenateOfficers@tufts.edu     | All of Senate             | TCUSenate_All_REF                            |
+| TCUJOfficers@tufts.edu          | All of J                  | TCUJudiciary_REF                             |
+| TCUECOMOfficers@tufts.edu       | All of ECOM               | TCUElectionsCommission_REF                   |
 
 # Controlling Access with Grouper
 
@@ -117,16 +117,20 @@ You should now see the groups:
 
 <img title="" src="assets/grouper/4.png" alt="" width="520">
 
+> [!NOTE]
+> 
+> The grouper groups changed names since this screenshot. Refer to the tables in this guide for the updated names.
+
 ## List of Grouper Groups
 
-| Grouper Name             | Purpose                                                                                | Membership                   |
-| ------------------------ | -------------------------------------------------------------------------------------- | ---------------------------- |
-| TCUECOM_Permissions      | Control access to ECOM's shared inbox & membership of J's distribution list            | All of ECOM                  |
-| TCUJUDICIARY_Permissions | Control access to J's shared inbox & membership of J's distribution list               | All of Judiciary             |
-| TCUSENATE_ALL            | Control membership of Senate's distribution list                                       | All of Senate                |
-| TCUSENATE_Permissions    | Control access to Senate's shared inbox                                                | Senate Exec + Chair Outreach |
-| TCUTREASURY_Permissions  | Control access to Treasury's shared inbox                                              | Treasurers                   |
-| TCUWEBMASTER_Permissions | Control access to Webmaster's shared inbox & designate ownership of all Grouper groups | Webmaster + OCL + Chair CSL  |
+| Grouper Name               | Purpose                                                                                | Membership                   |
+| -------------------------- | -------------------------------------------------------------------------------------- | ---------------------------- |
+| TCUElectionsCommission_REF | Control access to ECOM's shared inbox & membership of J's distribution list            | All of ECOM                  |
+| TCUJudiciary_REF           | Control access to J's shared inbox & membership of J's distribution list               | All of Judiciary             |
+| TCUSenate_All_REF          | Control membership of Senate's distribution list                                       | All of Senate                |
+| TCUSenate_Ref              | Control access to Senate's shared inbox                                                | Senate Exec + Chair Outreach |
+| TCUTreasury_REF            | Control access to Treasury's shared inbox                                              | Treasurers                   |
+| TCUWebmaster_REF           | Control access to Webmaster's shared inbox & designate ownership of all Grouper groups | Webmaster + OCL + Chair CSL  |
 
 ## Managing Grouper Membership
 
@@ -137,7 +141,7 @@ You should now see the groups:
 
 1. Ensure the TCU Directory is up-to-date
 
-2. Copy the respective UTLNs; *Separate columns are available to the right of the Senate tab for TCUSENATE_Permissions and TCUTreasury_Permissions*
+2. Copy the respective UTLNs; *Separate columns are available to the right of the Senate tab for TCUSenate_Ref and TCUTreasury_REF*
 
 <img title="" src="assets/grouper/G1.png" alt="" width="470">
 
