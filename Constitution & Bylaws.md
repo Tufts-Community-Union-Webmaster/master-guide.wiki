@@ -16,6 +16,12 @@ to box and all references should point towards the official box site and files. 
 | Box Vanity Link      | https://tufts.box.com/v/VANITY-LINK             | The custom URL that can be set when sharing important/official box files. Any name can be chosen for the vanity link. This is a secondary link that points to the file on Box.             |
 | Box Static Link      | https://tufts.box.com/shared/static/ACTUAL-LINK | The actual link that contains the box file. This is what most people use to share files when there is no vanity link. This link always works, even if the vanity link and shortcut do not. |
 
+# The Constitution & Bylaws Folder
+
+The folder has both .pdf files of the official Constitution & Bylaws and a folder called "Working Documents", where members of the Tufts Community can download .docx files of the same documents to propose referenda.
+
+![]()
+
 # Upload File to Box Folder
 
 1. Set up Box File Sync. Follow this link to learn how to set up box file sync.
@@ -24,89 +30,47 @@ to box and all references should point towards the official box site and files. 
 
 ![](assets/cb/1.png)
 
-3. Sign the PDF document. Refer to [Document Signing](Document-Signing) section.
+3. Navigate to [Constitution & Bylaws](https://tufts.app.box.com/folder/238531648736?v=tcu-constitution-bylaws) folder
 
-4. Navigate to the existing folder on the file sync (Tufts Community Union -> Constitution & Bylaws) and note down the exact way the file is named (before the .pdf).
+4. Select the file you wish to update
 
-![](assets/cb/2.png)
+5. Select "Upload New Version"
 
-5. Name the file to be uploaded **exactly the same as it appears in the file sync**.
-
-6. **Replace** the file sync file with the new file. Make sure it asks if you want to replace the old file. This ensures Box properly adds the new file as a revision to the same file, allowing people to scroll back through old versions of the TPM, as well as ensuring the links remain the same.
-
-![](assets/cb/3.png)
+6. Select the PDF file. Now, the file's "v" should increment up by one.
 
 7. Go to "Information.boxnote" and update the log that specifies when the file was ratified internally.
 
-8. Double check that both the TCU website shortcut and vanity link lead to the file.
-   
-   - For example, the TPM is: https://tcu.tufts.edu/bylaws/tpm and https://tufts.box.com/v/tcutreasury-tpm   
-   - Check here for a list of all TCU website shortcut redirects
+8. Go to "Working Documents" and upload the .docx version of the file using the same steps above. Ensure that you have renamed the files to reflect the last time it was updated.
+
+### Double check that the file is shared correctly
+
+We need to ensure that the file's share links have properly remained the same after uploading a new version of the file.
+
+1. Go to the .pdf file you just uploaded![]()
+
+2. Press "Share"<img src="assets/cb/T1.png" title="" alt="" data-align="left">
+
+3. Press "Link Settings"![](assets/cb/T2.png)
+
+4. Ensure that the *Publish content broadly with a custom, non-private URL* is enabled and ensure that the link matches the table below![](assets/cb/T3.png)
+
+| Name          | Box Link                                                                 | Vanity Link                                 | Website Shortcut                      |
+| ------------- | ------------------------------------------------------------------------ | ------------------------------------------- | ------------------------------------- |
+| Constitution  | https://tufts.box.com/shared/static/vv62s33i65xejppgwpli4c75achzrlbo.pdf | https://tufts.box.com/v/tcu-constitution    | http://tcu.tufts.edu/constitution     |
+| Senate Bylaws | https://tufts.box.com/shared/static/r3w9hwqsogxo7avnadbi60yx2j5um4sg.pdf | https://tufts.box.com/v/tcusenate-bylaws    | http://tcu.tufts.edu/bylaws/senate    |
+| Treasury TPM  | https://tufts.box.com/shared/static/wqq1lkg9xgpv6zwpgudbrqtli9t7nbkz.pdf | https://tufts.box.com/v/tcutreasury-tpm     | https://tcu.tufts.edu/bylaws/tpm      |
+| J Bylaws      | https://tufts.box.com/shared/static/kvfqnza8mdseu1by98u0u3sps5f30sbc.pdf | https://tufts.box.com/v/tcujudiciary-bylaws | http://tcu.tufts.edu/bylaws/judiciary |
+| ECOM Bylaws   | https://tufts.box.com/shared/static/f2sndbgj1y5kfkw8vkdsw73xupecn8f7.pdf | https://tufts.box.com/v/tcuecom-bylaws      | http://tcu.tufts.edu/bylaws/ecom      |
 
 ## Troubleshooting
 
 ### Box Cleared Vanity Link
 
-**You cannot access the file from either the TCU website shortcut nor Box vanity link**
-
-1. Go to share button
-
-![](assets/cb/T1.png)
-
-2. Ensure the settings in this pane look exactly like this *(substitute the TPM's vanity link with the applicable document's vanity link in the picture below)*:
-
-![](assets/cb/T2.png)
-
-3. Press "Link Settings", and ensure the settings look just like this:
-
-![](assets/cb/T3.png)
+**You cannot access the file from either the TCU website shortcut nor Box vanity link** -> Follow [Double check that the file is shared correctly](#3-Double-check-that-the-file-is-shared-correctly) steps above.
 
 ### TCU Website Shortcut Broken
 
-**You cannot access the file from the TCU website shortcut, but you can access the file from the Box vanity link.**
+**You cannot access the file from the TCU website shortcut, but you can access the file from the Box vanity link.** -> Follow [Double check that the file is shared correctly](#3-Double-check-that-the-file-is-shared-correctly) steps above.
 
-1. Double check to ensure the TCU website redirect manager is properly redirecting to the vanity link. Follow steps here.
-
-# Document Signing
-
-## Introduction
-
-Signing a document serves as an official digital signature placed on any PDF file. This makes it unmodifiable and is an emerging digital standard for all official published documents. Doing so ensures that the public knows there is one official trusted version of the document and any copy of the document without the signature is not official nor should be trusted. In an emerging digital age, it is important to sign documents published online so that it is easy for people to recognize when a document is original and an official version. This is especially important when talking about bylaws and constitutions. While it is possible to remove the certificate and modify the document, it is impossible to forge a signature on a modified document (in other words, it is impossible for someone to modify the document and re-assign the same certificate to that document).
-
-There is one official certificate for the Tufts Community Union, and it should always stay just that. Multiple certificates defeat the purpose in the first place. The certificate is found in the Office of the Webmaster folder as a ".p12" file. This is then paired with a password which allows someone to assign the certificate to a file. This process is done using Adobe Acrobat.
-
-1. Download the TCU Certificate file from Box
-
-<img src="assets/cb/A1.png" title="" alt="" width="430">
-
-2. Go to Adobe Acrobat and search `Certificates` in the top right search bar.
-
-<img src="assets/cb/A2.png" title="" alt="" width="430">
-
-3. Press `Certify (Invisible signature)`
-
-<img src="assets/cb/A3.png" title="" alt="" width="430">
-
-4. **STEPS 3-6 FIRST TIME ONLY:** Press `Configure new Digital ID``
-
-<img src="assets/cb/A4.png" title="" alt="" width="430">
-
-5. Press `Use a Digital ID from a file`
-
-<img title="" src="assets/cb/A5.png" alt="" width="430">
-
-6. Navigate to the `.p12` file in your downloads select it and press `Open`
-
-<img src="assets/cb/A6.png" title="" alt="" width="430">
-
-7. It should now appear in your certificate bar; select it
-
-<img title="" src="assets/cb/A7.png" alt="" width="430">
-
-8. Select `No changes allowed` and paste in the password for the certificate (found in email or Box)
-
-<img src="assets/cb/A8.png" title="" alt="" width="430">
-
-9. Press `Sign`. Make sure you put the signed file in a folder called "Signed" so you do not overwrite the unsigned file. Keep the unsigned file in a separate folder so you are able to modify it and re-sign it in case you messed something up.
-
-<img src="assets/cb/A8.png" title="" alt="" width="430">
+[!NOTE]
+Remember, links from the website redirect to the shared vanity link and then the shared vanity link redirects to the actual Box file, so ensuring that the vanity link is set up correct is key. If you need to change the vanity link, then refer to the [Website](Website) section of the guide.
