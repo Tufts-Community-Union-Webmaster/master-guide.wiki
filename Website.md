@@ -180,9 +180,18 @@ Use the examples already made. For example, if you want `tcu.tufts.edu/hello` to
 
 ### List of Redirects
 
-## Recommended Setup for Voting Season
-
-*coming soon*
+| **Website Redirect** | **Redirected Link**                                                  |
+| -------------------- | -------------------------------------------------------------------- |
+| /webmaster           | https://github.com/Tufts-Community-Union-Webmaster/master-guide/wiki |
+| /box                 | https://tufts.box.com/v/tufts-community-union                        |
+| /constitution        | https://tufts.box.com/v/tcu-constitution                             |
+| /bylaws              | https://tufts.box.com/v/tcu-constitution-bylaws                      |
+| /bylaws/tpm          | https://tufts.box.com/v/tcutreasury-tpm                              |
+| /bylaws/senate       | https://tufts.box.com/v/tcusenate-bylaws                             |
+| /bylaws/judiciary    | https://tufts.box.com/v/tcujudiciary-bylaws                          |
+| /bylaws/ecom         | https://tufts.box.com/v/tcuecom-bylaws                               |
+| /links/minutes       | https://tufts.box.com/v/tcusenate-minutes                            |
+| /links/resolutions   | https://tufts.box.com/v/tcusenate-resolutions                        |
 
 ## Announcement Bar
 
