@@ -29,18 +29,30 @@ The folder has both .pdf files of the official Constitution & Bylaws and a folde
 ![](assets/cb/1.png)
 
 3. Navigate to [Constitution & Bylaws](https://tufts.app.box.com/folder/238531648736?v=tcu-constitution-bylaws) folder
+   
+   <img src="assets/cb/B1.png" title="" alt="" width="420">
 
-4. Select the file you wish to update
+4. Press the 3 dots on the current document
+   
+   <img src="assets/cb/B2.png" title="" alt="" width="420">
 
 5. Select "Upload New Version"
+   
+   <img src="assets/cb/B3.png" title="" alt="" width="420">
 
 6. Select the PDF file. Now, the file's "v" should increment up by one.
+   
+   <img src="assets/cb/B4.png" title="" alt="" width="420">
 
 7. Go to "Information.boxnote" and update the log that specifies when the file was ratified internally.
+   
+   <img src="assets/cb/B7.png" title="" alt="" width="420">
 
 8. Go to "Working Documents" and upload the .docx version of the file using the same steps above. Ensure that you have renamed the files to reflect the last time it was updated.
+   
+   <img src="assets/cb/B8.png" title="" alt="" width="420">
 
-### Double check that the file is shared correctly
+### Step 9: Double check that the file is shared correctly
 
 We need to ensure that the file's share links have properly remained the same after uploading a new version of the file.
 
