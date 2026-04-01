@@ -44,15 +44,19 @@ The folder has both .pdf files of the official Constitution & Bylaws and a folde
 
 We need to ensure that the file's share links have properly remained the same after uploading a new version of the file.
 
-1. Go to the .pdf file you just uploaded![](assets/cb/B6.png)
+1. Go to the .pdf file you just uploaded<img src="assets/cb/B6.png" title="" alt="" width="508">
 
 2. Press "Share"
    
-   ![](assets/cb/T1.png)
+   <img src="assets/cb/T1.png" title="" alt="" width="103">
 
-3. Press "Link Settings"![](assets/cb/T2.png)
+3. Press "Link Settings"
+   
+   <img src="assets/cb/T2.png" title="" alt="" width="349">
 
-4. Ensure that the *Publish content broadly with a custom, non-private URL* is enabled and ensure that the link matches the table below![](assets/cb/T3.png)
+4. Ensure that the *Publish content broadly with a custom, non-private URL* is enabled and ensure that the link matches the table below
+   
+   <img src="assets/cb/T3.png" title="" alt="" width="351">
 
 | Name          | Box Link                                                                 | Vanity Link                                 | Website Shortcut                      |
 | ------------- | ------------------------------------------------------------------------ | ------------------------------------------- | ------------------------------------- |
@@ -72,5 +76,5 @@ We need to ensure that the file's share links have properly remained the same af
 
 **You cannot access the file from the TCU website shortcut, but you can access the file from the Box vanity link.** -> Follow [Double check that the file is shared correctly](#Double-check-that-the-file-is-shared-correctly) steps above.
 
-[!NOTE]
-Remember, links from the website redirect to the shared vanity link and then the shared vanity link redirects to the actual Box file, so ensuring that the vanity link is set up correct is key. If you need to change the vanity link, then refer to the [Website Redirects](Website#Setting-up-Redirects) section of the guide.
+> [!NOTE]
+> Remember, links from the website redirect to the shared vanity link and then the shared vanity link redirects to the actual Box file, so ensuring that the vanity link is set up correct is key. If you need to change the vanity link, then refer to the [Website Redirects](Website#Setting-up-Redirects) section of the guide.
